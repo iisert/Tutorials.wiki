@@ -52,16 +52,14 @@ The the command would translate to
 
 # Caveats
 
-1. Although IT won't kill jobs on the compute node, they might.
+1. You'll run into walltime
   
 2. 2 ssh tunnels might slow down the speed. Cannot do a direct tunnel to compute node, since they are not available on the institute network.
   
-3. "Illegal" cause we haven't used the pbs scheduler
-  
-4. The compute nodes only seem to have 20GBs of ram and 40 cpus per node
+3. Long wait times if you ask for ELongQ (168:00:00)
   
   
 
 # Benefits
 
-1. No time limit. Scheduler takes a long time to assign you to ELongQ (even 2hrs is not enough of wait time), so bypasses that.
+1. The resources are officially allotted and are yours to use for the time being.
