@@ -13,7 +13,7 @@
   `ssh $USER:172.27.1.152`
   
 3. Start an Interactive session using the `-I` flag. \
-For example if you used the following PBS attributes in your batch script \ 
+For example if you used the following PBS attributes in your batch script  
 ```
 #PBS -l nodes=7:ppn=4
 #PBS -l mem=2gb
