@@ -1,11 +1,11 @@
-# Prerequisites:
+# Prerequisites
 
 1. Anaconda, jupyterlab and required packages to be installed on your master node
   
 2. Your ssh keys (of masternode) copied to the computes nodes
   
 
-# Instructions set:
+# Instructions set
 
 1. Open 2 Terminals on your local machine.
   
@@ -43,19 +43,18 @@
 11. Enjoy ;)
   
 
-# Caveats:
+# Caveats
 
 1. Although IT won't kill jobs on the compute node, they might.
   
-2. 2 ssh tunnels might slow down the speed
+2. 2 ssh tunnels might slow down the speed. Cannot do a direct tunnel to compute node, since they are not available on the institute network.
   
-3. "Illegal" cause we havent used the pbs scheduler
+3. "Illegal" cause we haven't used the pbs scheduler
   
-4. they only seem to have 20GBs of ram and 40 cpus per node
+4. The compute nodes only seem to have 20GBs of ram and 40 cpus per node
   
-5. Would need to copy your masternode-ssh-keys to your local-machine for direct tunnelling
   
 
-# Benefits:
+# Benefits
 
-1. No time limit. Scheduler takes a long time to assign you to ELongQ (even 2hrs is not enough), so bypass that.
+1. No time limit. Scheduler takes a long time to assign you to ELongQ (even 2hrs is not enough of wait time), so bypasses that.
