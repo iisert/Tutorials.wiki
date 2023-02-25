@@ -19,8 +19,8 @@ For example if you used the following PBS attributes in your batch script \
 #PBS -l mem=2gb
 #PBS -l walltime=15:00:00
 #PBS -q default
-``` \
-The the command would translate to \ 
+``` 
+The the command would translate to  
 ` $ qsub -I -X -q default -l select=7:ncpus=4,walltime=15:00:00,mem=2gb`
   
 4. After you are assigned a node, proceed as follows
@@ -31,11 +31,7 @@ The the command would translate to \
 
 7. Start the Jupyter server using `jupyter-lab --no-browser --port 8546`
 
-8. You will be shown a url of the nature
-  
-  `http://localhost:8546/lab?token=XXXXXXXXXXXXXXXXXXXXX`
-  
-  Make note of the url.
+8. You will be shown a url of the nature, `http://localhost:8546/lab?token=XXXXXXXXXXXXXXXXXXXXX`. Make note of the url.
 
 9. Open a second terminal on your local machine T2, no create a ssh tunnel (from local-machine to master-node) using,
   `ssh -L 8546:localhost:8546 $USER:172.27.1.152`
