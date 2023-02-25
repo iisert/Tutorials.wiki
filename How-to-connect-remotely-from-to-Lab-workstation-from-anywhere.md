@@ -4,9 +4,7 @@
 3. Install Tailscale on your local machine.
 4. Sign in using the group Gmail id and pass.
 5. Connect using the command: 
-'''
-$ ssh (user)@workstation
-'''
+```$ ssh (user)@workstation```
 6. You are now in the workstations terminal
 
 # How to use HP Z2 G9 Workstation for Jupyterlab/notebook remotely:
