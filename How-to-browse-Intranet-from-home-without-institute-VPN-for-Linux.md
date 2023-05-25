@@ -29,4 +29,9 @@ sshuttle -r <username>@singh 0/0
 
 and leave the terminal window alone.
 
-5. This will route all the intranet traffic to you laptop, visit ``` 172.27.1.51 ``` to confirm.
+5. You will be first asked to enter your local sudo password, and then your ssh password for the lab-workstation. After success, it should display
+
+![image](https://github.com/iisert/Tutorials/assets/125633071/ca36bd67-b13e-450d-b6e1-e791ebdb06ed)
+
+
+6. This will route all the intranet traffic to you laptop, visit ``` 172.27.1.51 ``` to confirm.
