@@ -35,3 +35,7 @@ and leave the terminal window alone.
 
 
 6. This will route all the intranet traffic to you laptop, visit ``` 172.27.1.51 ``` to confirm.
+
+# Windows:
+
+See [this](https://sshuttle.readthedocs.io/en/stable/windows.html)
