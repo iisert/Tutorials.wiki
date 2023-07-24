@@ -8,7 +8,7 @@
 ```
 4. This will activate the conda/mamba base environment in your cmd
 
-# Bonus
+# Bonus: Install *nano* the command line editor.
 
 1. Install Chocolatey using Powershell:
 ```
