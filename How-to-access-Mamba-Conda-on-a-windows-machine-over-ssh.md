@@ -1,7 +1,7 @@
 # The tutorial
 
 1. SSH into the windows machine
-2. Verify your Anaconda/Mambaforge installation path
+2. Verify/find your Anaconda/Mambaforge installation path
 3. type in the cmd
 ```
 {Anaconda/Mambaforge installation path}\\Scripts\\activate.bat
